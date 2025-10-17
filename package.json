@@ -1,0 +1,19 @@
+{
+  "name": "igloo-inspired-website",
+  "version": "1.0.0",
+  "description": "A modern website inspired by Igloo with beautiful animations and gradients",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "website",
+    "modern",
+    "animations",
+    "gradients",
+    "responsive"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
